@@ -1,0 +1,25 @@
+Galvin-Rowley Shortlist Report Generator - V6
+==============================================
+Expected source information document: gre-shortlist-full-report.docx
+Also accepted: gre-shortlist-full-report (1).docx / gre-shortlist-full-report(1).docx
+Started: 2026-05-22 15:44:51
+Folder:  C:\Users\hugh.williams\OneDrive - Peninsula Grammar\Desktop\Desktop\Galvin-Rowley\7 Shortlist_Report_Formatter_V6_Source_DOCX
+Python:  C:\Users\hugh.williams\AppData\Local\Programs\Python\Python312\python.exe
+
+Source information document: gre-shortlist-full-report.docx
+Template/style document:     galvin-rowley-shortlist-report-template-edit.docx
+Output document:             galvin-rowley-shortlist-report-final.docx
+
+Generating report...
+Wrote C:\Users\hugh.williams\OneDrive - Peninsula Grammar\Desktop\Desktop\Galvin-Rowley\7 Shortlist_Report_Formatter_V6_Source_DOCX\galvin-rowley-shortlist-report-final.docx
+Source used: C:\Users\hugh.williams\OneDrive - Peninsula Grammar\Desktop\Desktop\Galvin-Rowley\7 Shortlist_Report_Formatter_V6_Source_DOCX\gre-shortlist-full-report.docx
+Template used: C:\Users\hugh.williams\OneDrive - Peninsula Grammar\Desktop\Desktop\Galvin-Rowley\7 Shortlist_Report_Formatter_V6_Source_DOCX\galvin-rowley-shortlist-report-template-edit.docx
+Candidates parsed: 4
+Resumes parsed: 4
+Heatmap rows: 4
+Style mode: filled the supplied Galvin-Rowley template in-place
+Core Capabilities colours: v4 hard-applied; Total column navy; scores: 0-2 red, 3-4 yellow, 5-6 light blue, 7-10 dark blue
+
+DONE. Created:
+C:\Users\hugh.williams\OneDrive - Peninsula Grammar\Desktop\Desktop\Galvin-Rowley\7 Shortlist_Report_Formatter_V6_Source_DOCX\galvin-rowley-shortlist-report-final.docx
+

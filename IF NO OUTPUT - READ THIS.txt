@@ -1,0 +1,12 @@
+IF NO OUTPUT IS CREATED
+
+1. Make sure you extracted the ZIP first. Do not run it from inside the ZIP preview.
+2. Make sure Python 3 is installed.
+3. Make sure these files are in the same folder as the runner:
+
+   gre-shortlist-full-report.docx
+   galvin-rowley-shortlist-report-template-edit.docx
+   shortlist_reformatter.py
+   run_formatter.py
+
+4. Open formatter_run_log.txt. It will list the files it can see and the exact error.

@@ -1,0 +1,7 @@
+FILES INCLUDED
+
+- START HERE - Generate Report - V6.cmd
+- run_formatter.py
+- shortlist_reformatter.py
+- gre-shortlist-full-report.docx
+- galvin-rowley-shortlist-report-template-edit.docx
